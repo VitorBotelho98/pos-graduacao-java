@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "c38a1eeb1e3ca025",
+        "id": "95d777bd22ea593d",
         "type": "tabs",
         "children": [
           {
-            "id": "027e9fe1c9e2a645",
+            "id": "c23126348483085e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1.fundamentos_java/modulo_1/2.3 - Encapsulamento.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "2.3 - Encapsulamento"
             }
           }
         ]
@@ -181,35 +185,35 @@
       "bases:Criar nova base": false
     }
   },
-  "active": "027e9fe1c9e2a645",
+  "active": "c23126348483085e",
   "lastOpenFiles": [
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/08 - Strings, Imutabilidade e String Pool.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/03 - Classes, Atributos e Objetos.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/02 - Arrays e Laços de Repetição.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/01 - Variáveis, Operadores e Condicionais.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/07 - Pacotes, Modificadores de Acesso, Getters e Setters.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/06 - Herança e Polimorfismo.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/05 - Arrays de Objetos, Composição e Enums.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java/04 - Métodos e Construtores.md",
+    "1.fundamentos_java/modulo_1/2.2 - Abstração.md",
+    "1.fundamentos_java/modulo_1/2.1 - Introdução à Orientação a Objetos.md",
+    "1.fundamentos_java/modulo_1/2 - Princípios de Orientação a Objetos.md",
+    "1.fundamentos_java/modulo_1/1 - Por que Java?.md",
+    "1.fundamentos_java/modulo_1/5.1 - Fundamentos de Streams.md",
+    "1.fundamentos_java/modulo_1/6 - Gerenciadores de dependências e Build Java.md",
+    "1.fundamentos_java/modulo_1/5 - Streams.md",
+    "1.fundamentos_java/modulo_1/4 - APIs essenciais do Java.md",
+    "1.fundamentos_java/modulo_1/3 - Estruturas de Dados.md",
+    "1.fundamentos_java/modulo_1/2.6 - Integração dos Quatro Pilares.md",
+    "1.fundamentos_java/modulo_1/2.5 - Polimorfismo.md",
+    "1.fundamentos_java/modulo_1/2.4 - Herança.md",
+    "1.fundamentos_java/modulo_1/2.3 - Encapsulamento.md",
+    "1.fundamentos_java/modulo_1/6.8 - Maven vs Gradle e aplicação prática.md",
+    "1.fundamentos_java/modulo_1/6.7 - Docker e publicação.md",
+    "1.fundamentos_java/modulo_1/6.6 - Qualidade e segurança.md",
+    "1.fundamentos_java/modulo_1/6.5 - Build e automação.md",
+    "1.fundamentos_java/modulo_1/6.4 - Gerenciamento avançado de dependências.md",
+    "1.fundamentos_java/modulo_1/6.3 - Gradle.md",
+    "1.fundamentos_java/modulo_1/6.2 - Maven.md",
+    "1.fundamentos_java/modulo_1/6.1 - Fundamentos de Build.md",
+    "1.fundamentos_java/modulo_1/5.8 - Boas práticas e otimização com Streams.md",
+    "1.fundamentos_java/modulo_1/5.9 - Aplicação prática de Streams no backend.md",
+    "1.fundamentos_java/modulo_1/01 - Por que Java?.md",
+    "1.fundamentos_java/modulo_1/3.3 - Interface Set e suas implementações.md",
+    "1.fundamentos_java/modulo_1/3.2 - Interface List e suas implementações.md",
     "modulo_0/Sintaxe e Orientação a Objetos em Java",
-    "modulo_0/Fundamentos da Plataforma Java/10 - XML em Java (JAXB, JAX-RS e JAX-WS).md",
-    "modulo_0/Fundamentos da Plataforma Java/09 - Persistência em Java (JDBC, JPA e ORM).md",
-    "modulo_0/Fundamentos da Plataforma Java/08 - APIs Empresariais Java (CDI, EJB, JMS, JTA e JNDI).md",
-    "modulo_0/Fundamentos da Plataforma Java/07 - Empacotamento Java (JAR, WAR e EAR).md",
-    "modulo_0/Fundamentos da Plataforma Java/06 - Edições da Plataforma Java (Java SE, EE, Jakarta EE e ME).md",
-    "modulo_0/Fundamentos da Plataforma Java/05 - Especificações Java (JSR, JCP, JSP e Servlet).md",
-    "modulo_0/Fundamentos da Plataforma Java/04 - Módulos e Memória da JVM (JPMS e JMM).md",
-    "modulo_0/Fundamentos da Plataforma Java/03 - A JVM (Java Virtual Machine).md",
-    "modulo_0/Fundamentos da Plataforma Java/02 - A Plataforma Java (JDK, JRE, JLS e JVM Spec).md",
-    "modulo_0/Fundamentos da Plataforma Java/01 - O que é java?.md",
-    "modulo_0/Módulos e Memória da JVM (JPMS e JMM).md",
-    "modulo_0/Empacotamento Java (JAR, WAR e EAR).md",
-    "modulo_0/XML em Java (JAXB, JAX-RS e JAX-WS).md",
-    "modulo_0/APIs Empresariais Java (CDI, EJB, JMS, JTA e JNDI).md",
-    "modulo_0/Persistência em Java (JDBC, JPA e ORM).md",
-    "modulo_0/Especificações Java (JSR, JCP, JSP e Servlet).md",
-    "modulo_0/Edições da Plataforma Java (Java SE, EE, Jakarta EE e ME).md",
-    "modulo_0/A Plataforma Java (JDK, JRE, JLS e JVM Spec).md",
     "Sem título.canvas",
     "modulo_0"
   ]
