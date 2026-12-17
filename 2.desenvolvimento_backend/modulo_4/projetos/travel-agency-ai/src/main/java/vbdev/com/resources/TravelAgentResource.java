@@ -1,0 +1,24 @@
+package vbdev.com.resources;
+
+import jakarta.inject.Inject;
+import jakarta.ws.rs.Consumes;
+import jakarta.ws.rs.POST;
+import jakarta.ws.rs.Path;
+import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.core.MediaType;
+import vbdev.com.ia.TravelAgentAssistant;
+
+@Path("/travel")
+public class TravelAgentResource {
+
+    @Inject
+    private TravelAgentAssistant assistant;
+
+    @POST
+    @Consumes(MediaType.TEXT_PLAIN)
+    @Produces(MediaType.TEXT_PLAIN)
+    public String ask(String question) {
+        return assistant.chat(question);
+    }
+
+}

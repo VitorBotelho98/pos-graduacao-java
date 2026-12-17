@@ -187,6 +187,19 @@
   },
   "active": "c23126348483085e",
   "lastOpenFiles": [
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/Main.class",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/domain/Client.class",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/domain/enums/TypeTransaction.class",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/domain/enums",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/domain/Transaction.class",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon/domain",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com/zenon",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br/com",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/classes/br",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/generated-sources/annotations",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/target/generated-sources",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/zenon-fraud-detector/HELP.md",
+    "1.fundamentos_java/modulo_pratico/modulo1-projeto-zenon-bank/README.md",
     "1.fundamentos_java/modulo_1/2.2 - Abstração.md",
     "1.fundamentos_java/modulo_1/2.1 - Introdução à Orientação a Objetos.md",
     "1.fundamentos_java/modulo_1/2 - Princípios de Orientação a Objetos.md",
@@ -210,11 +223,6 @@
     "1.fundamentos_java/modulo_1/6.1 - Fundamentos de Build.md",
     "1.fundamentos_java/modulo_1/5.8 - Boas práticas e otimização com Streams.md",
     "1.fundamentos_java/modulo_1/5.9 - Aplicação prática de Streams no backend.md",
-    "1.fundamentos_java/modulo_1/01 - Por que Java?.md",
-    "1.fundamentos_java/modulo_1/3.3 - Interface Set e suas implementações.md",
-    "1.fundamentos_java/modulo_1/3.2 - Interface List e suas implementações.md",
-    "modulo_0/Sintaxe e Orientação a Objetos em Java",
-    "Sem título.canvas",
-    "modulo_0"
+    "Sem título.canvas"
   ]
 }
