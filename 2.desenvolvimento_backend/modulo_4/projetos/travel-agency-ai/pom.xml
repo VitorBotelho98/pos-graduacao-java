@@ -46,9 +46,11 @@
             <groupId>io.quarkiverse.langchain4j</groupId>
             <artifactId>quarkus-langchain4j-ollama</artifactId>
         </dependency>
+        <!-- Substitui o Easy RAG (banco vetorial em memória) pelo PgVector (PostgreSQL com extensão vector)
+             para persistir os embeddings dos documentos em banco de dados. -->
         <dependency>
             <groupId>io.quarkiverse.langchain4j</groupId>
-            <artifactId>quarkus-langchain4j-easy-rag</artifactId>
+            <artifactId>quarkus-langchain4j-pgvector</artifactId>
         </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
